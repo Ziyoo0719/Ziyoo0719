@@ -50,7 +50,7 @@ I dual-boot **Windows 11** and **Ubuntu**. I’ve also spent time with Zorin OS 
 The snake eats a year of [my submissions](https://leetcode.cn/u/loving-bohrx0e/), one day at a time.
 
 <p>
-<a href="https://leetcode.cn/u/loving-bohrx0e/">
+<a href="https://leetcode.cn/u/ziyoo0719/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/leetcode-dark.svg">
     <img width="100%" src="./assets/leetcode-light.svg" alt="A snake moving across my LeetCode calendar. Each orange square marks a day I submitted code.">
